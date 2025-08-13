@@ -1,0 +1,4 @@
+CCCM Somalia Theme Screenshot
+This file serves as a placeholder for the theme screenshot.
+WordPress themes should have a screenshot.png file (1200x900px) to display in the themes list.
+For now, this text file indicates the theme structure is complete.
